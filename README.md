@@ -1,8 +1,3 @@
-<!-- MasterHead -->
-<a href="./fallout_grayscale%20(1).gif">
-  <img width="100%" src="./BEZEHEL.gif" alt="Header GIF"/>
-</a>
-
 <!-- Greeting -->
 <!--<h2 align="center">❂ I am Pranav Dubey</h2>-->
 
